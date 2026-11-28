@@ -14,8 +14,9 @@ menu:
             icon: user
 ---
 
-- Ph.D. student
-- Ai Research Engineer
+- Researcher
+  - Kim, K. H., Lee, W., & Lim, B. H. (2026). Primary token issuance and liquidity-segmented returns in crypto markets. *Finance Research Letters*. Advance online publication. https://doi.org/10.1016/j.frl.2026.111103
+- Engineer
 - Guitarist
   - [Preta, 2019](https://www.melon.com/album/detail.htm?albumId=10250152)
   - [OBSCURE, 2016](https://www.melon.com/album/detail.htm?albumId=10023293)
