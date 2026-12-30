@@ -8,6 +8,11 @@ pagination:
 enableRobotsTXT: true
 hasCJKLanguage: false
 
+taxonomies:
+    category: categories
+    series: series
+    tag: tags
+
 permalinks:
     post: /p/:slug/
     page: /:slug/
@@ -45,8 +50,8 @@ params:
           url: https://www.linkedin.com/in/kyeong-hun-kim-430ba075/
         - name: instagram
           url: https://www.instagram.com/kurt_k2h/
-        - name: velog
-          url: https://velog.io/@kurt_kim
+        - name: brunch
+          url: https://brunch.co.kr/@bigevlt
 
 related:
     includeNewer: true

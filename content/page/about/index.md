@@ -9,7 +9,7 @@ aliases:
 lastmod: '2023-01-01'
 menu:
     main: 
-        weight: -90
+        weight: -50
         params:
             icon: user
 ---

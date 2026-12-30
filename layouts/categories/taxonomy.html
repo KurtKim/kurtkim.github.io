@@ -1,0 +1,13 @@
+{{- define "main" }}
+<header class="page-header">
+  <h1>{{ .Title }}</h1>
+</header>
+<ul class="terms-tags">
+  {{- /* PaperMod's .Data.Terms omits categories until the first post. */}}
+  {{- range .Pages }}
+  <li>
+    <a href="{{ .RelPermalink }}">{{ .LinkTitle }} <sup><strong>{{ len .RegularPages }}</strong></sup></a>
+  </li>
+  {{- end }}
+</ul>
+{{- end }}

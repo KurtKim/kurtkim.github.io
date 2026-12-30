@@ -1,0 +1,45 @@
+{{- with .GetTerms "categories" }}
+<div class="post-footer">
+  <p class="post-meta">
+    카테고리
+    {{- range . }} <a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>{{ end }}
+  </p>
+</div>
+{{- end }}
+
+{{- range .GetTerms "series" }}
+{{- $parts := .RegularPages }}
+<details class="toc">
+  <summary><span class="title">{{ .LinkTitle }} · 총 {{ len $parts }}편</span></summary>
+  <div class="inner">
+    <ol>
+      {{- range $parts }}
+      <li>
+        {{- if eq . $ }}
+        <strong aria-current="page">{{ .Title }}</strong>
+        {{- else }}
+        <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+        {{- end }}
+      </li>
+      {{- end }}
+    </ol>
+    <a href="{{ .RelPermalink }}">시리즈 전체 보기</a>
+  </div>
+</details>
+{{- if gt (len $parts) 1 }}
+<nav class="paginav" aria-label="{{ .LinkTitle }} 회차 이동">
+  {{- with $parts.Next $ }}
+  <a class="prev" rel="prev" href="{{ .RelPermalink }}">
+    <span class="title">« 이전 편</span>
+    <span>{{ .Title }}</span>
+  </a>
+  {{- end }}
+  {{- with $parts.Prev $ }}
+  <a class="next" rel="next" href="{{ .RelPermalink }}">
+    <span class="title">다음 편 »</span>
+    <span>{{ .Title }}</span>
+  </a>
+  {{- end }}
+</nav>
+{{- end }}
+{{- end }}
